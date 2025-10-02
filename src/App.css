@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.hero-section {
+  background-image: url("../assets/Banner-min.jpg");
+}
