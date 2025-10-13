@@ -2,8 +2,13 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <div className="bg-gray-100">
-      <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10 w-10/12 mx-auto">
+    <div className="bg-white py-20">
+      <footer className="footer footer-horizontal footer-center flex-col gap-2 ">
+        <div>
+          <a className="btn btn-ghost text-xl">
+            Action<span className="text-yellow-400">Gallery</span>
+          </a>
+        </div>
         <nav className="grid grid-flow-col gap-4">
           <a className="link link-hover">About us</a>
           <a className="link link-hover">Contact</a>

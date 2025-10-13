@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Apple MacBook Pro 16”",
+    "description": "Powerful M3 Pro chip with 16GB RAM and 1TB SSD storage.",
+    "currentBidPrice": 1450,
+    "timeLeft": "2h 30m",
+    "bidsCount": 12,
+    "image": "../assets/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise cancellation and up to 30 hours of battery life.",
+    "currentBidPrice": 320,
+    "timeLeft": "5h 12m",
+    "bidsCount": 7,
+    "image": "../assets/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Canon EOS R6 Camera",
+    "description": "Full-frame mirrorless camera perfect for both photography and videography.",
+    "currentBidPrice": 2100,
+    "timeLeft": "1d 4h",
+    "bidsCount": 18,
+    "image": "../assets/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "iPhone 15 Pro Max",
+    "description": "Latest Apple flagship phone with titanium build and A17 Pro chip.",
+    "currentBidPrice": 1150,
+    "timeLeft": "3h 47m",
+    "bidsCount": 22,
+    "image": "../assets/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "Samsung 55” QLED 4K TV",
+    "description": "Vivid picture quality with Quantum HDR and Smart TV features.",
+    "currentBidPrice": 870,
+    "timeLeft": "6h 22m",
+    "bidsCount": 14,
+    "image": "../assets/Bid5-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Rolex Submariner Watch",
+    "description": "Luxury automatic diving watch, stainless steel edition.",
+    "currentBidPrice": 8900,
+    "timeLeft": "4d 2h",
+    "bidsCount": 31,
+    "image": "../assets/Bid6-min.png"
+  },
+  {
+    "id": 7,
+    "title": "Dell XPS 13 Laptop",
+    "description": "Sleek ultrabook with Intel i7 13th Gen and InfinityEdge display.",
+    "currentBidPrice": 960,
+    "timeLeft": "12h 8m",
+    "bidsCount": 10,
+    "image": "../assets/Bid7-min.png"
+  },
+  {
+    "id": 8,
+    "title": "PlayStation 5 Console",
+    "description": "Next-gen gaming console with DualSense controller and 1TB storage.",
+    "currentBidPrice": 550,
+    "timeLeft": "7h 45m",
+    "bidsCount": 25,
+    "image": "../assets/Bid1-min.png"
+  },
+  {
+    "id": 9,
+    "title": "Nike Air Jordan 1 Retro",
+    "description": "Iconic sneaker design with premium leather upper and cushioned sole.",
+    "currentBidPrice": 240,
+    "timeLeft": "9h 30m",
+    "bidsCount": 8,
+    "image": "../assets/Bid2-min.png"
+  },
+  {
+    "id": 10,
+    "title": "DJI Mini 4 Pro Drone",
+    "description": "Compact drone with 4K HDR camera and obstacle sensing technology.",
+    "currentBidPrice": 920,
+    "timeLeft": "1d 10h",
+    "bidsCount": 16,
+    "image": "../assets/Bid3-min.png"
+  }
+]

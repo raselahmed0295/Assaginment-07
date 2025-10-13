@@ -2,8 +2,8 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <div className="bg-gray-100">
-      <div className="navbar flex justify-between bg-base-200 mx-auto w-10/12">
+    <div className="bg-white w-full">
+      <div className="navbar justify-between w-10/12 mx-auto">
         <div>
           <a className="btn btn-ghost text-xl">
             Action<span className="text-yellow-400">Gallery</span>
